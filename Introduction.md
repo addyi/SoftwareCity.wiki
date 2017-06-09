@@ -1,0 +1,1 @@
+**SoftwareCity** relieved the recognition of the quality in a project. Thanks to the 3rd object visualization,of metrics and structural property , the user can easily detect which class need a rework. 
